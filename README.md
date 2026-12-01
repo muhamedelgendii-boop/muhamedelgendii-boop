@@ -1,16 +1,37 @@
-## Hi there 👋
+Hi, I’m Muhamed 👋
 
-<!--
-**muhamedelgendii-boop/muhamedelgendii-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity & Networking Learner
 
-Here are some ideas to get you started:
+I’m an aspiring IT and Cybersecurity professional focused on building practical skills through hands-on labs and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+* 🔐 Currently exploring Cybersecurity and SOC operations
+* 🌐 Learning Networking and infrastructure fundamentals
+* 🖥️ Practicing Windows administration and Active Directory
+* 🐍 Building my Python programming skills
+* 🧪 Documenting hands-on labs and technical projects
+
+Technical Interests
+
+* Networking
+* Cybersecurity Fundamentals
+* SOC Analysis
+* Windows & Active Directory
+* Linux
+* Python
+
+Tools & Technologies
+
+* Cisco Packet Tracer
+* VMware Workstation
+* Windows Server
+* Ubuntu
+* Python
+
+Current Focus
+
+Building practical cybersecurity labs, improving my troubleshooting skills, and documenting my learning journey through real projects.
+
+⸻
+
+Learning by doing. Improving every day.
 -->
