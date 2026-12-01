@@ -1,14 +1,14 @@
-Hi, I’m Muhamed 👋
+Hi, I’m Muhamed 
 
 Cybersecurity & Networking Learner
 
 I’m an aspiring IT and Cybersecurity professional focused on building practical skills through hands-on labs and continuous learning.
 
-* 🔐 Currently exploring Cybersecurity and SOC operations
-* 🌐 Learning Networking and infrastructure fundamentals
-* 🖥️ Practicing Windows administration and Active Directory
-* 🐍 Building my Python programming skills
-* 🧪 Documenting hands-on labs and technical projects
+* Currently exploring Cybersecurity and SOC operations
+* Learning Networking and infrastructure fundamentals
+* Practicing Windows administration and Active Directory
+* Building my Python programming skills
+* Documenting hands-on labs and technical projects
 
 Technical Interests
 
