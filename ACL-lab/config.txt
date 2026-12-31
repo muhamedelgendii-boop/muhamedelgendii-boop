@@ -1,0 +1,11 @@
+! Extended ACL - Guest HTTP Access
+
+ip access-list extended GUEST-FILTER
+ 5 permit tcp 192.168.50.0 0.0.0.255 host 192.168.40.10 eq 80
+ 10 deny ip 192.168.50.0 0.0.0.255 192.168.40.0 0.0.0.255
+ 20 permit ip any any
+exit
+
+interface g0/0.50
+ ip access-group GUEST-FILTER in
+exit
