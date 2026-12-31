@@ -31,4 +31,4 @@ Configure and test Access Control Lists (ACLs) on Cisco routers.
 
 ## Network Topology
 
-![Network Topology](Network%20topology.png)
+![Network Topology](network%20topology.png)
