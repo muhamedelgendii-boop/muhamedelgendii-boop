@@ -30,7 +30,7 @@ I'm building practical skills in Networking and Cybersecurity through hands-on l
 - Network access control
 - Testing and verification
 
-[View Project](./ACL-Lab)
+[View Project](./ACL-lab)
 
 ## Currently Learning
 - Advanced Networking
