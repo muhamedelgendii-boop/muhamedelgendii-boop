@@ -18,3 +18,13 @@ Configure and test Access Control Lists (ACLs) on Cisco routers.
 - Network Security
 - Access Control
 - Network Troubleshooting
+
+## What I Learned
+
+- Configuring Extended Access Control Lists (ACLs).
+- Controlling network traffic between VLANs.
+- Allowing specific HTTP traffic using TCP port 80.
+- Applying ACLs to router subinterfaces.
+- Verifying ACL rules using Cisco IOS commands.
+- Troubleshooting network connectivity.
+- Documenting network security configurations.
