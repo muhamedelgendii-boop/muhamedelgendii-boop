@@ -28,3 +28,7 @@ Configure and test Access Control Lists (ACLs) on Cisco routers.
 - Verifying ACL rules using Cisco IOS commands.
 - Troubleshooting network connectivity.
 - Documenting network security configurations.
+
+## Network Topology
+
+![Network Topology](Network%20topology.png)
