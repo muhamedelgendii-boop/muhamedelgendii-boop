@@ -1,37 +1,42 @@
-Hi, I’m Muhamed 
+# Hi, I'm Muhamed Elgendy 👋
 
-Cybersecurity & Networking Learner
+### Networking & Cybersecurity Enthusiast
 
-I’m an aspiring IT and Cybersecurity professional focused on building practical skills through hands-on labs and continuous learning.
+I'm building practical skills in Networking and Cybersecurity through hands-on labs and real-world projects.
 
-* Currently exploring Cybersecurity and SOC operations
-* Learning Networking and infrastructure fundamentals
-* Practicing Windows administration and Active Directory
-* Building my Python programming skills
-* Documenting hands-on labs and technical projects
+## Technical Skills
+- Networking Fundamentals
+- VLANs & Trunking
+- Inter-VLAN Routing
+- Access Control Lists (ACLs)
+- Network Troubleshooting
+- Windows Server & Active Directory
+- Linux Fundamentals
 
-Technical Interests
+## Tools & Technologies
+- Cisco Packet Tracer
+- Wireshark
+- VMware
+- Windows Server
+- Linux
+- Python
+- Git & GitHub
 
-* Networking
-* Cybersecurity Fundamentals
-* SOC Analysis
-* Windows & Active Directory
-* Linux
-* Python
+## Featured Projects
 
-Tools & Technologies
+### ACL Configuration Lab
+- Extended ACL configuration
+- HTTP traffic filtering
+- Network access control
+- Testing and verification
 
-* Cisco Packet Tracer
-* VMware Workstation
-* Windows Server
-* Ubuntu
-* Python
+[View Project](./ACL-Lab)
 
-Current Focus
+## Currently Learning
+- Advanced Networking
+- Network Security
+- SOC Fundamentals
+- Python for Cybersecurity
 
-Building practical cybersecurity labs, improving my troubleshooting skills, and documenting my learning journey through real projects.
-
-⸻
-
-Learning by doing. Improving every day.
--->
+## Goal
+Building strong technical foundations in Networking and Cybersecurity through continuous learning and practical projects.
