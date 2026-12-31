@@ -52,7 +52,7 @@ Building strong technical foundations in Networking and Cybersecurity through co
 
 | Project | Description | Technologies |
 |---|---|---|
-| [ACL Configuration Lab](./ACL-Lab) | Network traffic filtering using Extended ACLs | Cisco IOS, Packet Tracer |
+| [ACL Configuration Lab](./ACL-lab) | Network traffic filtering using Extended ACLs | Cisco IOS, Packet Tracer |
 
 ## Contact
 
