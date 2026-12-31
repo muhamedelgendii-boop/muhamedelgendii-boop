@@ -47,3 +47,13 @@ I'm building practical skills in Networking and Cybersecurity through hands-on l
 
 ## Goal
 Building strong technical foundations in Networking and Cybersecurity through continuous learning and practical projects.
+
+## My Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [ACL Configuration Lab](./ACL-Lab) | Network traffic filtering using Extended ACLs | Cisco IOS, Packet Tracer |
+
+## Contact
+
+- GitHub: [Muhamed Elgendy](https://github.com/muhamedelgendii-boop)
