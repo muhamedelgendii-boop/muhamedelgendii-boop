@@ -12,6 +12,13 @@ I'm building practical skills in Networking and Cybersecurity through hands-on l
 - Network Troubleshooting
 - Windows Server & Active Directory
 - Linux Fundamentals
+  
+- ## Skills & Tools
+![Cisco](https://img.shields.io/badge/Cisco-049fd9?style=for-the-badge&logo=cisco&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## Tools & Technologies
 - Cisco Packet Tracer
